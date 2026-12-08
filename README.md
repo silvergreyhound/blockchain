@@ -1,6 +1,4 @@
 <p align="center">
-  <img src="docs/hero.svg" alt="Silver Grey Ledger — A shared record no one can rewrite. Motto: None Swifter Than These." width="1280" />
-</p>
 
 Silver Greyhound builds Silver Grey Ledger, a permissioned blockchain for national defense supply chains and access records. Authorized parties share one consistent history. No single organization controls the record.
 
