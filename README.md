@@ -1,6 +1,8 @@
 <p align="center">
 <h1 align="center">SILVER GREYHOUND BLOCKCHAIN</h1>
 
+---
+
 Silver Greyhound builds Silver Grey Ledger, a permissioned blockchain for national defense supply chains and access records. Authorized parties share one consistent history. No single organization controls the record.
 
 **01 — The record**
