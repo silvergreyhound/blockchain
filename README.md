@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="docs/hero.svg" alt="Silver Grey Ledger — A shared record no one can rewrite. Motto: None Swifter Than These." width="1280" />
+  <img src="docs/hero.svg" alt="Silver Greyhound Blockchain — A shared record no one can rewrite. Motto: None Swifter Than These." width="1280" />
 </p>
 
-Silver Greyhound builds Silver Grey Ledger, a permissioned blockchain for national defense supply chains and access records. Authorized parties share one consistent history. No single organization controls the record.
+Silver Greyhound builds Silver Greyhound Blockchain, a permissioned blockchain for national defense supply chains and access records. Authorized parties share one consistent history. No single organization controls the record.
 
 **01 — The record**
 
@@ -67,7 +67,7 @@ The namespace test needs `sudo -n`, `ip`, `iptables-legacy`, and `ethtool`. This
 
 ## Name
 
-The name comes from the silver greyhound, the emblem of the British King's Messengers. Motto: *None Swifter Than These.* Silver Grey Ledger is not affiliated with or endorsed by the UK or U.S. governments or their courier services.
+The name comes from the silver greyhound, the emblem of the British King's Messengers. Motto: *None Swifter Than These.* Silver Greyhound Blockchain is not affiliated with or endorsed by the UK or U.S. governments or their courier services.
 
 ## Licence
 

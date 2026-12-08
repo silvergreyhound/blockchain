@@ -1,4 +1,4 @@
-// Package crypto wraps the signature and hash algorithms Silver Grey Ledger uses.
+// Package crypto wraps the signature and hash algorithms Silver Greyhound Blockchain uses.
 //
 // It does not implement cryptographic primitives. ML-DSA-65 is Go's
 // crypto/mldsa (FIPS 204). SLH-DSA-SHAKE-128s is cloudflare.org/circl

@@ -1,4 +1,4 @@
-# Silver Grey Ledger website
+# Silver Greyhound Blockchain website
 
 Next.js 15 static export for https://silvergreyhound.github.io/silver-grey-ledger/.
 

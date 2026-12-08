@@ -1,4 +1,4 @@
-// Package codec is the canonical binary encoding for Silver Grey Ledger.
+// Package codec is the canonical binary encoding for Silver Greyhound Blockchain.
 //
 // Every integer field is big-endian and fixed width, so a value has one
 // encoding. Lengths and list counts use the DER definite form, and a

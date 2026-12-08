@@ -1,10 +1,10 @@
-# Silver Grey Ledger: Design Specification
+# Silver Greyhound Blockchain: Design Specification
 
 *None Swifter Than These.*
 
 **Status: M4.** M5 is on hold and is not started. Nothing in this document is a performance claim except the measurements in [benchmarks.md](benchmarks.md), which record one run on the build VM. They describe that run. Every other size below is arithmetic from published parameter sizes, not a measurement. Section 11 records the owner's decisions. Section 12 is the normative encoding M0 ships. Section 13 is the normative consensus behaviour M1 ships. Section 14 is the normative storage, crash recovery, local cluster, and CLI M2 ships. Section 15 is the normative transport, mempool, API, and measured figures M3 ships. Section 16 is the normative governance behaviour M4 ships. Sections 12–15 are the record of what those milestones shipped; where they say a later milestone has not been built, section 16 supersedes that sentence.
 
-Version 0.1, 10 Nov 2026. Public repository: https://github.com/silvergreyhound/silver-grey-ledger. Source: the *Silver Grey Ledger* concept whitepaper (Nov 2026).
+Version 0.1, 10 Nov 2026. Public repository: https://github.com/silvergreyhound/silver-grey-ledger. Source: the *Silver Greyhound Blockchain* concept whitepaper (Nov 2026).
 
 ---
 
@@ -18,7 +18,7 @@ Version 0.1, 10 Nov 2026. Public repository: https://github.com/silvergreyhound/
 - **Clear attribution.** Every entry is signed by a named, role-checked identity. Every block is signed by the leader that proposed it and certified by the nodes that voted for it.
 - **Post-quantum signatures by default.** We use ML-DSA (FIPS 204) and SHA-3 (FIPS 202). SLH-DSA (FIPS 205) protects long-lived root and genesis keys.
 - **Production quality from the first commit.** Every milestone ships real, tested code. Later milestones add features; nothing is rewritten.
-- **A layer alongside existing systems.** Those systems connect through the API and CLI. Silver Grey Ledger replaces none of them.
+- **A layer alongside existing systems.** Those systems connect through the API and CLI. Silver Greyhound Blockchain replaces none of them.
 
 ### Non-goals
 - No cryptocurrency, tokens, fees, mining, or open membership. It is permissioned only.
@@ -412,7 +412,7 @@ Decided by the owner on 12 Nov 2026, after the M4 review. All five are closed.
 
 Decided for the public tree after M4.
 
-13. **Public name.** Silver Grey Ledger. The motto is "None Swifter Than These." The module path is `github.com/silvergreyhound/silver-grey-ledger`. The command is `silvergrey`. The public repository is https://github.com/silvergreyhound/silver-grey-ledger. M5 is on hold and is not started.
+13. **Public name.** Silver Greyhound Blockchain. The motto is "None Swifter Than These." The module path is `github.com/silvergreyhound/silver-grey-ledger`. The command is `silvergrey`. The public repository is https://github.com/silvergreyhound/silver-grey-ledger. M5 is on hold and is not started.
 
 ---
 

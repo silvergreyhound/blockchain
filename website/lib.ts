@@ -1,9 +1,9 @@
 /** Public product name. One place to change it. British spelling: grey, never gray. */
-export const PRODUCT_NAME = "Silver Grey Ledger";
+export const PRODUCT_NAME = "Silver Greyhound Blockchain";
 export const TAGLINE = "A shared record no one can rewrite";
 /** Title used for the home page, Open Graph and social cards. */
 export const SITE_TITLE = `${PRODUCT_NAME} — ${TAGLINE}`;
-/** Template for inner page titles, e.g. "Government — Silver Grey Ledger". */
+/** Template for inner page titles, e.g. "Government — Silver Greyhound Blockchain". */
 export const TITLE_TEMPLATE = `%s — ${PRODUCT_NAME}`;
 
 /** Public GitHub organization and repository slug. */
