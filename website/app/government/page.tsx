@@ -21,7 +21,7 @@ export default function Government() {
           rows={[
             { title: "Defense supply chain provenance", body: "Record each critical supply-chain event, such as a component leaving a factory, once. Shipments cannot be hidden by changing one server.", tag: "Concept" },
             { title: "Access records", body: "Record clearances granted and system logins. Access logs cannot be erased by one compromised server.", tag: "Concept" },
-            { title: "Audit", body: "Full history visible to authorized parties in real time, with clear attribution of every change. Less reliance on bilateral agreements and manual audits.", tag: "Concept" },
+            { title: "Audit", body: "Full history visible to authorized parties in real time, with clear attribution of every change.", tag: "Concept" },
           ]}
         />
       </Section>
@@ -50,7 +50,7 @@ export default function Government() {
         <Split label="Procurement" title="Nothing to procure yet.">
           <p className="text-[17px] leading-7 text-mist">
             {/* POST-LANDING COPY: go live only once the code is in the repo. Pre-landing text is in REBRAND.md. */}
-            {PRODUCT_NAME} is in development. A production build is in the public repository. No network has been deployed. Agencies and partners who want to follow or discuss the design can get in touch.
+            {PRODUCT_NAME} is in development. No network has been deployed. Agencies and partners who want to follow or discuss the design can get in touch.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <Button href="/contact/">Contact</Button>

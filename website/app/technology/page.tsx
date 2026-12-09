@@ -36,7 +36,7 @@ export default function Technology() {
 
       <Section tone="graphite">
         <Split label="Data" title="Only the minimum on the ledger.">
-          <p className="text-[17px] leading-7 text-mist">Identifiers, timestamps, status changes, and cryptographic hashes of supporting documents. Full documents stay in existing secure stores. The ledger records that they existed and were not altered.</p>
+          <p className="text-[17px] leading-7 text-mist">Identifiers, timestamps, status changes, and cryptographic hashes of supporting documents. Full documents stay in existing secure stores.</p>
         </Split>
         <LayerDiagram className="reveal mt-20 w-full text-white/80" />
       </Section>

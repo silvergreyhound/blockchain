@@ -26,7 +26,7 @@ export default function OpenSource() {
             <li>↳ {WHITEPAPER_FILE} — the concept draft, November 2026.</li>
             <li>↳ README.md — a short description.</li>
             <li>↳ The source of the production build, in development.</li>
-            <li>↳ The source of this website, served by GitHub Pages.</li>
+            <li>↳ The source of this website.</li>
           </ul>
         </Split>
         <Rows
@@ -39,7 +39,7 @@ export default function OpenSource() {
 
       <Section>
         <Split label="Planned build" title="What is being built.">
-          <p className="text-[17px] leading-7 text-mist">These are the decisions for the production build. They are in development and not released.</p>
+          <p className="text-[17px] leading-7 text-mist">Decisions for the production build. In development, not released.</p>
         </Split>
         <Rows
           rows={[
@@ -56,7 +56,7 @@ export default function OpenSource() {
         <Split label="Run and build" title="Get the source.">
           <div className="space-y-4">
             <Cmd>{`git clone ${REPO}.git`}</Cmd>
-            <p className="text-[15px] leading-6 text-mist">The production build is in development and not released. See the README in the repository for its current state.</p>
+            <p className="text-[15px] leading-6 text-mist">See the README in the repository for the current state.</p>
           </div>
         </Split>
       </Section>
